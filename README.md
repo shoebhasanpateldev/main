@@ -1,0 +1,2 @@
+# main
+THIS IS AN SMART WEBSITE
